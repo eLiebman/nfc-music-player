@@ -34,7 +34,11 @@ browser and streams selected files into the ignored `.release-drafts/` folder.
 AWS, duplicate, upload, or validation failures leave the complete draft intact
 so it can be corrected and retried. It supports single- and multi-track
 releases, track ordering, lyrics, About text, artist overrides, and force mode.
-It does not use AI or deploy the site.
+After creating or editing, review the local QA page and use the explicit
+Deploy live button to commit the generated release files and push `main` to
+GitHub Pages. Deployment refuses to run when unrelated local changes are
+present as staged changes; unstaged changes are temporarily stashed and
+reapplied afterward. It does not use AI.
 Video files selected in the editor are transcoded locally with `ffmpeg` into
 mobile and desktop MP4 variants before they are uploaded to S3; no hosted
 transcoding server is involved.
